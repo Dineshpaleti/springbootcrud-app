@@ -1,0 +1,13 @@
+package com.jsp.databaseproject.springbootcrud_app;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class SpringbootcrudAppApplication {
+
+	public static void main(String[] args) {
+		SpringApplication.run(SpringbootcrudAppApplication.class, args);
+	}
+
+}
